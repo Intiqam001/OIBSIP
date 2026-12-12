@@ -1,0 +1,16 @@
+{
+  "name": "pizzaforge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PizzaForge — full-stack pizza ordering & inventory platform (React + Node.js + Express + MongoDB)",
+  "scripts": {
+    "setup": "npm install && npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently -n server,client -c red,cyan \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "seed": "npm run seed --prefix server",
+    "build": "npm run build --prefix client",
+    "start": "npm start --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
